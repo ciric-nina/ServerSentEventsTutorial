@@ -1,4 +1,4 @@
-# Server Sent Evvents (SSE); demonstracija rada
+# Server Sent Events (SSE); demonstracija rada
 
 ## Overview
 
